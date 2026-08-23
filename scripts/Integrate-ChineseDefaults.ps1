@@ -15,7 +15,7 @@ param(
   [string]$ThemeArchivePath = "",
   [string]$GitHubToken = $env:GH_TOKEN,
   [ValidateRange(1, 2147483647)]
-  [int]$PackageRevision = 9,
+  [int]$PackageRevision = 10,
   [string]$UpdateRepository = "MikeKen-Ken/aseprite-bin"
 )
 
@@ -173,7 +173,7 @@ try {
 # These are first-run defaults; users can change them in Preferences.
 
 [general]
-language = zh_Hans_ceta
+language = en
 
 [theme]
 selected = $selectedTheme
@@ -260,7 +260,7 @@ selected = $selectedTheme
       "fallback" { "使用旧版汉化兜底" }
       default { "兼容性未验证" }
     }
-    "### 简体中文默认设置" >> $env:GITHUB_STEP_SUMMARY
+    "### 默认语言与简体中文支持" >> $env:GITHUB_STEP_SUMMARY
     "- 汉化版本：``$releaseTag``（插件包版本 ``$extensionVersion``）" >> $env:GITHUB_STEP_SUMMARY
     "- 兼容状态：$compatibilityLabel（``$matchMode``）" >> $env:GITHUB_STEP_SUMMARY
     if ($supportedAsepriteVersion) {
@@ -269,7 +269,7 @@ selected = $selectedTheme
     else {
       "- 汉化适配版本：未知，已使用最新稳定版" >> $env:GITHUB_STEP_SUMMARY
     }
-    "- 默认语言：``zh_Hans_ceta``" >> $env:GITHUB_STEP_SUMMARY
+    "- 默认语言：``en``（英文；可在偏好设置中切换为 ``zh_Hans_ceta``）" >> $env:GITHUB_STEP_SUMMARY
     "- 默认主题：``$selectedTheme``" >> $env:GITHUB_STEP_SUMMARY
     "- 界面字体：``BoutiqueBitmap9x9`` / ``BoutiqueBitmap7x7``" >> $env:GITHUB_STEP_SUMMARY
     "- 自动更新：已启用（包修订 ``$PackageRevision``）" >> $env:GITHUB_STEP_SUMMARY

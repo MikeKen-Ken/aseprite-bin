@@ -22,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  ASEPRITE_PACKAGE_REVISION: "9"
+  ASEPRITE_PACKAGE_REVISION: "10"
 
 jobs:
   build:
