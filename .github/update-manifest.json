@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "status": "published",
-  "buildKey": "v1.3.18.3|0.1.16|fallback|v1.3.18.2|pkg:10",
+  "buildKey": "v1.3.18.5|0.1.16|fallback|v1.3.18.2|pkg:10",
   "packageRevision": 10,
-  "asepriteVersion": "v1.3.18.3",
+  "asepriteVersion": "v1.3.18.5",
   "chineseRelease": "0.1.16",
   "chineseMatchMode": "fallback",
   "chineseSupportedAsepriteVersion": "v1.3.18.2",
-  "artifactId": 9686756171,
-  "artifactName": "aseprite-v1.3.18.3-zh-0.1.16-boutique-fallback-from-1.3.18.2",
-  "artifactUrl": "https://github.com/MikeKen-Ken/aseprite-bin/actions/runs/33172507176/artifacts/9686756171",
-  "artifactDigest": "sha256:67127416fe5a91282ebb26c58b1b9179434b24b3655414ce2c3751172060706b",
-  "workflowRunId": 33172507176,
-  "sourceCommit": "d1d9bc4b55fcb2055db5896140ef9bb051352b69",
-  "publishedAt": "2026-08-28T13:06:54.4325981+00:00",
-  "expiresAt": "2026-11-25T13:06:54.4325981+00:00"
+  "artifactId": 10139093596,
+  "artifactName": "aseprite-v1.3.18.5-zh-0.1.16-boutique-fallback-from-1.3.18.2",
+  "artifactUrl": "https://github.com/MikeKen-Ken/aseprite-bin/actions/runs/34443247011/artifacts/10139093596",
+  "artifactDigest": "sha256:3f6e6844df4cd5beb0f2857d0fb8742644bb12e01aa9a5f0bf51d7efbfcfba3c",
+  "workflowRunId": 34443247011,
+  "sourceCommit": "b5bbe7543a15c53f0791620d446a976b5eefb6ff",
+  "publishedAt": "2026-09-10T06:15:39.3521520+00:00",
+  "expiresAt": "2026-12-08T06:15:39.3521520+00:00"
 }
