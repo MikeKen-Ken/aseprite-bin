@@ -7,12 +7,12 @@
   "chineseRelease": "0.1.16",
   "chineseMatchMode": "fallback",
   "chineseSupportedAsepriteVersion": "v1.3.18.2",
-  "artifactId": 10850690385,
+  "artifactId": 13748356913,
   "artifactName": "aseprite-v1.3.18.6-zh-0.1.16-boutique-fallback-from-1.3.18.2",
-  "artifactUrl": "https://github.com/MikeKen-Ken/aseprite-bin/actions/runs/36101655823/artifacts/10850690385",
-  "artifactDigest": "sha256:cea3e19071822e75944045c706172a7992815aaf63cb8a6cc42093642db6618a",
-  "workflowRunId": 36101655823,
-  "sourceCommit": "585a79a5c771ed81357b32368f94ff816c28fdaf",
-  "publishedAt": "2026-09-25T06:30:24.4250624+00:00",
-  "expiresAt": "2026-12-23T06:30:24.4250624+00:00"
+  "artifactUrl": "https://github.com/MikeKen-Ken/aseprite-bin/actions/runs/42782462615/artifacts/13748356913",
+  "artifactDigest": "sha256:f8ec225ba5ea6e80cd61034322808347f2da19526058f481fc86daeb583ac6f4",
+  "workflowRunId": 42782462615,
+  "sourceCommit": "802ad8392a7bc26d950814f3e55c0b0cf4b8c98c",
+  "publishedAt": "2026-11-10T08:45:23.3983899+00:00",
+  "expiresAt": "2027-02-07T08:45:23.3983899+00:00"
 }
